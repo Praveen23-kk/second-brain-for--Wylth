@@ -162,3 +162,6 @@ Append-only. Newest at the bottom. Entry format: `## [YYYY-MM-DD] type | title`,
 - Looked through the recording first. Every frame showed the browser's tabs, address bar and bookmarks bar, which are personal and not needed. Cropped all of it out, leaving only the page. The silent audio track was dropped.
 - GitHub does not play a video file from the repository inside a README, so two files were made: `assets/brain-3d-demo.gif` (14 seconds, 800 px wide, 5.2 MB), which plays in the README and links to the live view, and `assets/brain-3d-demo.mp4` (the full 47 seconds, 3.9 MB), linked beneath it.
 - The original recording was not added to the project.
+
+## [2026-12-07] lint | README now links the finished reel
+- The front page listed where to find the index, the brief and the prompts, but not the reel itself. Added links to the finished reel, the notes on how it was made, and its script.

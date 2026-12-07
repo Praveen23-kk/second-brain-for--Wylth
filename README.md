@@ -52,6 +52,9 @@ A good answer cites wiki pages and says "not in the brain" where the brain has n
 
 | For | Open |
 |---|---|
+| **The finished reel** (41 seconds) | [outputs/reel/reel-v4-my-voice.mp4](outputs/reel/reel-v4-my-voice.mp4) |
+| How the reel was made, version by version | [outputs/reel/README.md](outputs/reel/README.md) |
+| The reel's script, with every claim traced to a source | [outputs/reel-script-v2.md](outputs/reel-script-v2.md) |
 | The whole brain as a 3D map | **[Open the live 3D view](https://praveen23-kk.github.io/second-brain-for--Wylth/)** (the same page as [brain-3d.html](brain-3d.html)) |
 | Everything, one line each | [master-index.md](master-index.md) |
 | The brief | [context/assignment.md](context/assignment.md) |
