@@ -150,3 +150,9 @@ Append-only. Newest at the bottom. Entry format: `## [YYYY-MM-DD] type | title`,
 - Commits use the account's GitHub no-reply address, set for this repository only, because the account does not show an email publicly and the machine's git settings held a personal one.
 - The drive is exFAT, which git treats as unsafe by default. The exception was passed per command and no global git setting was changed.
 - Verified after the push: the commit id on GitHub matches the local one, GitHub lists 56 files, none of them voice or private files, and the repository page loads.
+
+## [2026-12-07] output | 3D map published with GitHub Pages
+- The user asked for GitHub Pages to be turned on for the 3D view.
+- Done by pushing a `gh-pages` branch that holds only `index.html` (a copy of `brain-3d.html`) and a `.nojekyll` file. GitHub switched Pages on for that branch by itself, so no account setting was changed by hand and no login or token was handled.
+- Live at https://praveen23-kk.github.io/second-brain-for--Wylth/. Checked: the page returns HTTP 200, draws in a browser with no script errors, and shows 54 files and 296 links.
+- The live page is a copy. After rebuilding `brain-3d.html`, the `gh-pages` branch has to be updated too or the live view goes stale.

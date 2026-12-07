@@ -402,6 +402,28 @@ The user then asked several times whether v4 was ready ("give me the v4 video on
 
 ---
 
+## Prompt 22 — draft the reply, and the final video
+
+**Date:** 2026-12-07
+
+> yes draft in this chat only and give me the last video
+
+**What Claude did with it:** sent the final reel file and wrote a draft reply to the recruiter in the chat. Nothing was sent and the draft was not saved to a file.
+
+---
+
+## Prompt 23 — GitHub Pages for the 3D view
+
+**Date:** 2026-12-07
+
+> turn on github pages for the 3d view
+
+**What Claude did with it:** pushed a `gh-pages` branch containing only the 3D map. GitHub turned Pages on for it automatically. Checked the live page in a browser, then linked it from the README.
+
+**Produced:** https://praveen23-kk.github.io/second-brain-for--Wylth/
+
+---
+
 ## Prompts for the next steps (not run yet)
 
 **Voiceover**

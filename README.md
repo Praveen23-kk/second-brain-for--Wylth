@@ -4,6 +4,8 @@ A small second brain built in Claude Code, following Nate Herk's method. Its one
 
 It is a folder of markdown files. There is no app and nothing to install.
 
+**See it in 3D:** https://praveen23-kk.github.io/second-brain-for--Wylth/
+
 ## How it works
 
 ```
@@ -46,7 +48,7 @@ A good answer cites wiki pages and says "not in the brain" where the brain has n
 
 | For | Open |
 |---|---|
-| The whole brain as a 3D map | [brain-3d.html](brain-3d.html) (download and open in a browser) |
+| The whole brain as a 3D map | **[Open the live 3D view](https://praveen23-kk.github.io/second-brain-for--Wylth/)** (the same page as [brain-3d.html](brain-3d.html)) |
 | Everything, one line each | [master-index.md](master-index.md) |
 | The brief | [context/assignment.md](context/assignment.md) |
 | The prompts used to build this | [prompts-log.md](prompts-log.md) |

@@ -12,7 +12,7 @@ One line per file. Read this first, then open only what the question needs.
 | [README.md](README.md) | Introduction for a human visitor: what this is and how to try it |
 | [log.md](log.md) | Dated timeline of ingests, queries and outputs |
 | [prompts-log.md](prompts-log.md) | Every prompt used, word for word |
-| [brain-3d.html](brain-3d.html) | A 3D map of the brain: every file is a dot, every link is a line. Open it in a browser |
+| [brain-3d.html](brain-3d.html) | A 3D map of the brain: every file is a dot, every link is a line. Live at https://praveen23-kk.github.io/second-brain-for--Wylth/ |
 | [build_brain_3d.py](build_brain_3d.py) | Rebuilds the 3D map from the files as they are now |
 
 ## context/
