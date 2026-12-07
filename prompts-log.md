@@ -378,6 +378,30 @@ The user then asked several times whether v4 was ready ("give me the v4 video on
 
 ---
 
+## Prompt 20 — a .gitignore
+
+**Date:** 2026-12-07
+
+> make a gitignore also
+
+**What Claude did with it:** replaced the short `.gitignore` made earlier with a full one, and tested it on a throwaway copy to list exactly what would be left out and what would be published.
+
+**Produced:** `.gitignore`
+
+---
+
+## Prompt 21 — publish
+
+**Date:** 2026-12-07
+
+> push it to github now https://github.com/Praveen23-kk/second-brain-for--Wylth.git  this is the repo
+
+**What Claude did with it:** confirmed the repository was public and empty, scanned the files for anything private, committed 56 files with the account's no-reply address, pushed, and then checked on GitHub that the commit and the file list matched.
+
+**Produced:** https://github.com/Praveen23-kk/second-brain-for--Wylth
+
+---
+
 ## Prompts for the next steps (not run yet)
 
 **Voiceover**

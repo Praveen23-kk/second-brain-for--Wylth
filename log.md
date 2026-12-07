@@ -140,3 +140,13 @@ Append-only. Newest at the bottom. Entry format: `## [YYYY-MM-DD] type | title`,
 - This is the equivalent of the "3D brain" step in Nate Herk's method, which the first build had left out.
 - Checked in a browser: it draws, there are no script errors, and clicking a dot opens its details.
 - Rebuild it after adding files: `python build_brain_3d.py`.
+
+## [2026-12-07] build | .gitignore
+- Wrote a full `.gitignore` and tested it on a throwaway copy of the project. Left out: the voice sample, the cloned clips, working audio, caches, and any future secrets or local settings.
+
+## [2026-12-07] output | Published to GitHub
+- The user asked for the project to be pushed to https://github.com/Praveen23-kk/second-brain-for--Wylth (public, empty before the push).
+- Checked before publishing: 56 files, 69.8 MB, no voice files, no email addresses, phone numbers, local account paths or secrets.
+- Commits use the account's GitHub no-reply address, set for this repository only, because the account does not show an email publicly and the machine's git settings held a personal one.
+- The drive is exFAT, which git treats as unsafe by default. The exception was passed per command and no global git setting was changed.
+- Verified after the push: the commit id on GitHub matches the local one, GitHub lists 56 files, none of them voice or private files, and the repository page loads.
