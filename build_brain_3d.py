@@ -23,6 +23,7 @@ GROUPS = [
     (".claude/skills/", "Skills"),
     ("outputs/reel/", "The reel"),
     ("outputs/", "Outputs"),
+    ("assets/", "Outputs"),
 ]
 ROOT_GROUP = "Router and index"
 

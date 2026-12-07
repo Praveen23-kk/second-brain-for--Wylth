@@ -424,6 +424,19 @@ The user then asked several times whether v4 was ready ("give me the v4 video on
 
 ---
 
+## Prompt 24 — the recording in the README
+
+**Date:** 2026-12-07
+**Attached:** a 47-second screen recording of the 3D view (the original is not in the project)
+
+> can you added this in readme in github if possiable
+
+**What Claude did with it:** checked the recording frame by frame before publishing, cropped out the browser tabs and bookmarks that were visible in it, and made a short animation that plays in the README plus a compressed full-length video linked beneath it. GitHub cannot play a repository video inside a README, which is why the animation is a GIF.
+
+**Produced:** `assets/brain-3d-demo.gif`, `assets/brain-3d-demo.mp4`
+
+---
+
 ## Prompts for the next steps (not run yet)
 
 **Voiceover**

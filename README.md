@@ -6,6 +6,10 @@ It is a folder of markdown files. There is no app and nothing to install.
 
 **See it in 3D:** https://praveen23-kk.github.io/second-brain-for--Wylth/
 
+[![The second brain as a 3D map: turning, then opening a file to see what it links to](assets/brain-3d-demo.gif)](https://praveen23-kk.github.io/second-brain-for--Wylth/)
+
+*Every dot is a file and every line is a link between two files. Click the picture to open the live view, or watch the [full 47-second walkthrough](assets/brain-3d-demo.mp4).*
+
 ## How it works
 
 ```

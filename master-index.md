@@ -14,6 +14,8 @@ One line per file. Read this first, then open only what the question needs.
 | [prompts-log.md](prompts-log.md) | Every prompt used, word for word |
 | [brain-3d.html](brain-3d.html) | A 3D map of the brain: every file is a dot, every link is a line. Live at https://praveen23-kk.github.io/second-brain-for--Wylth/ |
 | [build_brain_3d.py](build_brain_3d.py) | Rebuilds the 3D map from the files as they are now |
+| `assets/brain-3d-demo.gif` | A 14-second animation of the 3D map, shown at the top of the README |
+| `assets/brain-3d-demo.mp4` | The full 47-second screen recording of the 3D map, with the browser toolbars cropped out |
 
 ## context/
 

@@ -156,3 +156,9 @@ Append-only. Newest at the bottom. Entry format: `## [YYYY-MM-DD] type | title`,
 - Done by pushing a `gh-pages` branch that holds only `index.html` (a copy of `brain-3d.html`) and a `.nojekyll` file. GitHub switched Pages on for that branch by itself, so no account setting was changed by hand and no login or token was handled.
 - Live at https://praveen23-kk.github.io/second-brain-for--Wylth/. Checked: the page returns HTTP 200, draws in a browser with no script errors, and shows 54 files and 296 links.
 - The live page is a copy. After rebuilding `brain-3d.html`, the `gh-pages` branch has to be updated too or the live view goes stale.
+
+## [2026-12-07] output | Screen recording of the 3D map added to the README
+- The user supplied a 47-second screen recording of the 3D view and asked for it to be added to the README on GitHub.
+- Looked through the recording first. Every frame showed the browser's tabs, address bar and bookmarks bar, which are personal and not needed. Cropped all of it out, leaving only the page. The silent audio track was dropped.
+- GitHub does not play a video file from the repository inside a README, so two files were made: `assets/brain-3d-demo.gif` (14 seconds, 800 px wide, 5.2 MB), which plays in the README and links to the live view, and `assets/brain-3d-demo.mp4` (the full 47 seconds, 3.9 MB), linked beneath it.
+- The original recording was not added to the project.
