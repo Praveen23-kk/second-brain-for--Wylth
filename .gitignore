@@ -1,0 +1,51 @@
+# ---------------------------------------------------------------------------
+# What stays OUT of the public repository
+# ---------------------------------------------------------------------------
+
+# Personal data: the maker's own voice sample and the clips cloned from it.
+# These must never be published.
+outputs/reel/voice-input/
+outputs/reel/audio-clone/
+
+# Working audio. The scripts rebuild all of it.
+outputs/reel/audio/
+*.ffmpeg.log
+
+# Secrets and private settings. None exist in this project today; these lines
+# are a guard in case one is added later.
+.env
+.env.*
+*.key
+*.pem
+secrets.*
+.claude/settings.local.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# Editors and operating systems
+.vscode/
+.idea/
+*.swp
+*~
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Scratch files
+*.tmp
+*.bak
+
+# ---------------------------------------------------------------------------
+# Optional: keep the repository small
+# ---------------------------------------------------------------------------
+# All four builds of the reel are published by default (about 70 MB together).
+# To publish only the final one, remove the "#" from the three lines below.
+# outputs/reel/reel-v1-*.mp4
+# outputs/reel/reel-v2-*.mp4
+# outputs/reel/reel-v3-*.mp4
